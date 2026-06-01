@@ -1,0 +1,620 @@
+{
+  "familles": {
+    "langages": {
+      "python": [
+        "python",
+        "python3",
+        "py",
+        "pyspark"
+      ],
+      "javascript": [
+        "javascript",
+        "js",
+        "node.js",
+        "nodejs",
+        "node",
+        "typescript",
+        "ts"
+      ],
+      "java": [
+        "java",
+        "java8",
+        "java11",
+        "java17",
+        "j2ee",
+        "jakarta",
+        "spring"
+      ],
+      "sql": [
+        "sql",
+        "mysql",
+        "postgresql",
+        "postgres",
+        "oracle",
+        "tsql",
+        "plsql",
+        "sqlite",
+        "mariadb"
+      ],
+      "r": [
+        "r",
+        "rlang",
+        "r-studio"
+      ],
+      "php": [
+        "php",
+        "php7",
+        "php8",
+        "zend"
+      ],
+      "csharp": [
+        "c#",
+        "csharp",
+        ".net",
+        "dotnet",
+        "asp.net"
+      ],
+      "cpp": [
+        "c++",
+        "cpp",
+        "cplusplus"
+      ],
+      "c": [
+        "c language"
+      ],
+      "ruby": [
+        "ruby",
+        "rails"
+      ],
+      "go": [
+        "go",
+        "golang"
+      ],
+      "rust": [
+        "rust"
+      ],
+      "scala": [
+        "scala"
+      ],
+      "kotlin": [
+        "kotlin"
+      ],
+      "swift": [
+        "swift",
+        "objective-c"
+      ],
+      "perl": [
+        "perl"
+      ],
+      "bash": [
+        "bash",
+        "shell",
+        "sh",
+        "zsh",
+        "powershell"
+      ],
+      "dart": [
+        "dart",
+        "flutter"
+      ],
+      "elixir": [
+        "elixir",
+        "phoenix"
+      ],
+      "haskell": [
+        "haskell"
+      ]
+    },
+    "frameworks_web": {
+      "react": [
+        "react",
+        "reactjs",
+        "react.js",
+        "next.js",
+        "nextjs"
+      ],
+      "angular": [
+        "angular",
+        "angularjs"
+      ],
+      "django": [
+        "django",
+        "django rest"
+      ],
+      "spring": [
+        "spring",
+        "spring boot",
+        "springboot"
+      ],
+      "vue": [
+        "vue",
+        "vuejs",
+        "vue.js",
+        "nuxt"
+      ],
+      "laravel": [
+        "laravel"
+      ],
+      "symfony": [
+        "symfony"
+      ],
+      "express": [
+        "express",
+        "express.js"
+      ],
+      "flask": [
+        "flask"
+      ],
+      "fastapi": [
+        "fastapi"
+      ],
+      "bootstrap": [
+        "bootstrap"
+      ],
+      "tailwind": [
+        "tailwind",
+        "tailwindcss"
+      ],
+      "jquery": [
+        "jquery"
+      ],
+      "asp_net_core": [
+        "asp.net core",
+        "dotnet core"
+      ],
+      "ruby_on_rails": [
+        "ruby on rails",
+        "rails"
+      ],
+      "meteor": [
+        "meteor"
+      ],
+      "ember": [
+        "ember"
+      ],
+      "backbone": [
+        "backbone"
+      ],
+      "graphql": [
+        "graphql",
+        "apollo"
+      ]
+    },
+    "data_engineering": {
+      "spark": [
+        "spark",
+        "apache spark",
+        "pyspark",
+        "spark sql",
+        "spark streaming"
+      ],
+      "kafka": [
+        "kafka",
+        "apache kafka",
+        "kafka connect",
+        "kafka streams"
+      ],
+      "airflow": [
+        "airflow",
+        "apache airflow"
+      ],
+      "dbt": [
+        "dbt",
+        "data build tool"
+      ],
+      "hadoop": [
+        "hadoop",
+        "hdfs",
+        "mapreduce",
+        "yarn"
+      ],
+      "talend": [
+        "talend",
+        "talend studio",
+        "open studio"
+      ],
+      "nifi": [
+        "nifi",
+        "apache nifi"
+      ],
+      "flink": [
+        "flink",
+        "apache flink"
+      ],
+      "beam": [
+        "beam",
+        "apache beam"
+      ],
+      "hive": [
+        "hive",
+        "apache hive",
+        "hql"
+      ],
+      "sqoop": [
+        "sqoop",
+        "apache sqoop"
+      ],
+      "databricks": [
+        "databricks"
+      ],
+      "presto": [
+        "presto",
+        "trino"
+      ],
+      "glue": [
+        "aws glue"
+      ],
+      "athena": [
+        "amazon athena"
+      ],
+      "redshift": [
+        "amazon redshift"
+      ],
+      "bigquery": [
+        "google bigquery"
+      ],
+      "snowflake": [
+        "snowflake"
+      ],
+      "elt_etl": [
+        "etl",
+        "elt",
+        "data pipeline"
+      ]
+    },
+    "cloud_devops": {
+      "aws": [
+        "aws",
+        "amazon web services",
+        "ec2",
+        "s3",
+        "lambda",
+        "rds",
+        "iam",
+        "cloudwatch",
+        "sqs",
+        "sns"
+      ],
+      "gcp": [
+        "gcp",
+        "google cloud",
+        "bigquery",
+        "cloud storage",
+        "compute engine",
+        "gke",
+        "cloud functions"
+      ],
+      "azure": [
+        "azure",
+        "microsoft azure",
+        "synapse",
+        "blob storage",
+        "azure devops",
+        "app service"
+      ],
+      "docker": [
+        "docker",
+        "container",
+        "docker-compose",
+        "docker swarm"
+      ],
+      "kubernetes": [
+        "kubernetes",
+        "k8s",
+        "helm",
+        "eks",
+        "gks",
+        "aks"
+      ],
+      "terraform": [
+        "terraform"
+      ],
+      "ansible": [
+        "ansible"
+      ],
+      "jenkins": [
+        "jenkins"
+      ],
+      "circleci": [
+        "circleci"
+      ],
+      "github_actions": [
+        "github actions"
+      ],
+      "gitlab_ci": [
+        "gitlab ci"
+      ],
+      "prometheus": [
+        "prometheus"
+      ],
+      "grafana": [
+        "grafana"
+      ],
+      "terraform_cloud": [
+        "terraform cloud"
+      ],
+      "cloudformation": [
+        "cloudformation"
+      ]
+    },
+    "bi_analytics": {
+      "power_bi": [
+        "power bi",
+        "powerbi",
+        "pbi",
+        "dax",
+        "power query"
+      ],
+      "tableau": [
+        "tableau",
+        "tableau desktop",
+        "tableau server"
+      ],
+      "metabase": [
+        "metabase"
+      ],
+      "looker": [
+        "looker",
+        "looker studio"
+      ],
+      "qlik": [
+        "qlik",
+        "qlikview",
+        "qliksense"
+      ],
+      "microstrategy": [
+        "microstrategy"
+      ],
+      "superset": [
+        "superset",
+        "apache superset"
+      ],
+      "excel": [
+        "excel",
+        "vba",
+        "pivot tables"
+      ],
+      "sas": [
+        "sas",
+        "sas guide"
+      ],
+      "pentaho": [
+        "pentaho"
+      ],
+      "cognos": [
+        "cognos"
+      ],
+      "spotfire": [
+        "spotfire"
+      ]
+    },
+    "databases_nosql": {
+      "mongodb": [
+        "mongodb",
+        "mongo",
+        "mongoose"
+      ],
+      "cassandra": [
+        "cassandra",
+        "apache cassandra",
+        "cql"
+      ],
+      "redis": [
+        "redis"
+      ],
+      "elasticsearch": [
+        "elasticsearch",
+        "elk",
+        "kibana",
+        "logstash"
+      ],
+      "neo4j": [
+        "neo4j",
+        "cypher"
+      ],
+      "dynamodb": [
+        "dynamodb"
+      ],
+      "couchbase": [
+        "couchbase"
+      ],
+      "mariadb": [
+        "mariadb"
+      ],
+      "snowflake": [
+        "snowflake"
+      ],
+      "hbase": [
+        "hbase"
+      ],
+      "clickhouse": [
+        "clickhouse"
+      ],
+      "influxdb": [
+        "influxdb"
+      ]
+    },
+    "data_science_ai": {
+      "pandas": [
+        "pandas"
+      ],
+      "numpy": [
+        "numpy"
+      ],
+      "scikit_learn": [
+        "scikit-learn",
+        "sklearn"
+      ],
+      "tensorflow": [
+        "tensorflow",
+        "tf"
+      ],
+      "pytorch": [
+        "pytorch"
+      ],
+      "keras": [
+        "keras"
+      ],
+      "nlp": [
+        "nlp",
+        "natural language processing",
+        "spacy",
+        "nltk",
+        "transformers",
+        "bert",
+        "gpt"
+      ],
+      "computer_vision": [
+        "opencv",
+        "vision par ordinateur",
+        "yolo"
+      ],
+      "xgboost": [
+        "xgboost"
+      ],
+      "lightgbm": [
+        "lightgbm"
+      ],
+      "mlflow": [
+        "mlflow"
+      ],
+      "jupyter": [
+        "jupyter",
+        "notebook"
+      ],
+      "matlab": [
+        "matlab"
+      ],
+      "statistics": [
+        "statistiques",
+        "stats"
+      ],
+      "deep_learning": [
+        "deep learning",
+        "apprentissage profond"
+      ]
+    },
+    "security": {
+      "cybersecurity": [
+        "cybersecurity",
+        "sécurité informatique"
+      ],
+      "pentesting": [
+        "pentesting",
+        "tests d'intrusion"
+      ],
+      "firewall": [
+        "firewall",
+        "pare-feu"
+      ],
+      "siem": [
+        "siem"
+      ],
+      "owasp": [
+        "owasp"
+      ],
+      "cryptography": [
+        "cryptographie"
+      ],
+      "iso27001": [
+        "iso 27001"
+      ],
+      "soc": [
+        "soc"
+      ]
+    },
+    "mobile": {
+      "android": [
+        "android",
+        "java android"
+      ],
+      "ios": [
+        "ios",
+        "swift ios",
+        "objective-c"
+      ],
+      "flutter": [
+        "flutter"
+      ],
+      "react_native": [
+        "react native"
+      ],
+      "xamarin": [
+        "xamarin"
+      ],
+      "ionic": [
+        "ionic"
+      ]
+    },
+    "testing_qa": {
+      "selenium": [
+        "selenium"
+      ],
+      "junit": [
+        "junit"
+      ],
+      "pytest": [
+        "pytest"
+      ],
+      "cypress": [
+        "cypress"
+      ],
+      "jest": [
+        "jest"
+      ],
+      "postman": [
+        "postman"
+      ],
+      "qa": [
+        "qa",
+        "assurance qualité"
+      ]
+    },
+    "soft_skills_methodes": {
+      "agile": [
+        "agile",
+        "scrum",
+        "kanban",
+        "safe"
+      ],
+      "devops": [
+        "devops"
+      ],
+      "git": [
+        "git",
+        "github",
+        "gitlab",
+        "bitbucket"
+      ],
+      "ci_cd": [
+        "ci/cd",
+        "cicd"
+      ],
+      "communication": [
+        "communication"
+      ],
+      "leadership": [
+        "leadership",
+        "management"
+      ],
+      "problem_solving": [
+        "résolution de problèmes"
+      ],
+      "teamwork": [
+        "travail d'équipe"
+      ],
+      "english": [
+        "anglais",
+        "english"
+      ],
+      "french": [
+        "français",
+        "french"
+      ],
+      "project_management": [
+        "gestion de projet",
+        "pmp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,201 @@
+nom_entreprise,secteur,taille,ville_siege,site_web,type
+TechMaroc SARL,Informatique,PME,Casablanca,https://techmaroc.ma,SSII
+InnoSoft SA,Technologies,ETI,Rabat,https://innosoft.ma,Produit
+DataFlow Morocco,Big Data,Startup,Casablanca,https://dataflow-ma.com,Conseil
+Maroc Telecom,Télécommunications,Grande Entreprise,Rabat,https://iam.ma,Telecom
+Attijariwafa Bank,Banque,Grande Entreprise,Casablanca,https://attijariwafabank.com,Banque
+OCP Group,Industrie / Digitalisation,Grande Entreprise,Casablanca,https://ocpgroup.ma,Autre
+Capgemini Morocco,Conseil / IT,Grande Entreprise,Casablanca,https://capgemini.com,SSII
+SQLI Morocco,Digital / E-commerce,Grande Entreprise,Rabat,https://sqli.com,SSII
+DXC Technology,IT Services,Grande Entreprise,Casablanca,https://dxc.com,SSII
+CGI Morocco,Conseil / IT,Grande Entreprise,Casablanca,https://cgi.com,SSII
+Orange Maroc,Télécommunications,Grande Entreprise,Rabat,https://orange.ma,Telecom
+Banque Centrale Populaire,Banque,Grande Entreprise,Casablanca,https://bcp.ma,Banque
+ITPro Flow,Cybersécurité,ETI,Meknès,https://itpro-flow.ma,Conseil
+NetMa Digital,IA / Machine Learning,ETI,Oujda,https://netma-digital.ma,SSII
+SoftMa Tech,E-commerce,PME,Agadir,https://softma-tech.ma,Produit
+AIVision Intelligence,BigData,Startup,Casablanca,https://aivision-intelligence.ma,Telecom
+TechMa Studio,Informatique,PME,Fès,https://techma-studio.ma,Telecom
+NetMa Cloud,BigData,PME,Rabat,https://netma-cloud.ma,Conseil
+TechFlow Systems,Informatique,Grande Entreprise,Fès,https://techflow-systems.ma,Autre
+DataMa Cloud,Blockchain,ETI,Marrakech,https://datama-cloud.ma,Telecom
+SecMa Group,Ingénierie,ETI,Tanger,https://secma-group.ma,Produit
+TechFlow Group,Finance,Startup,Marrakech,https://techflow-group.ma,Conseil
+InnoMa Flow,Télécommunications,PME,Tanger,https://innoma-flow.ma,Banque
+SoftMa Labs,Technologies,PME,Meknès,https://softma-labs.ma,Conseil
+CloudMa Connect,Cloud Computing,Grande Entreprise,Oujda,https://cloudma-connect.ma,Autre
+InnoMa Labs,Assurance,PME,Kénitra,https://innoma-labs.ma,Conseil
+DevMa Group,BigData,Startup,Rabat,https://devma-group.ma,Conseil
+WebMa Services,Cybersécurité,Grande Entreprise,Fès,https://webma-services.ma,Produit
+InnoMa Studio,Informatique,ETI,Casablanca,https://innoma-studio.ma,Telecom
+ITPro Connect,Blockchain,PME,Meknès,https://itpro-connect.ma,Conseil
+DigiMa Hub,Finance,ETI,Kénitra,https://digima-hub.ma,SSII
+WebMa Labs,Finance,Startup,Marrakech,https://webma-labs.ma,Conseil
+CloudFlow Systems,Finance,ETI,Rabat,https://cloudflow-systems.ma,Produit
+WebMa Solutions,Blockchain,PME,Rabat,https://webma-solutions.ma,SSII
+WebMa Tech,Conseil,Startup,Rabat,https://webma-tech.ma,Banque
+DigitalFlow Cloud,Blockchain,ETI,Tanger,https://digitalflow-cloud.ma,Telecom
+ITPro Tech,Digital,Startup,Oujda,https://itpro-tech.ma,Conseil
+DigiMa Cloud,Banque,ETI,Oujda,https://digima-cloud.ma,SSII
+CloudFlow Digital,Télécommunications,ETI,Marrakech,https://cloudflow-digital.ma,Telecom
+CloudFlow Services,Assurance,Grande Entreprise,Oujda,https://cloudflow-services.ma,Conseil
+TechMa Labs,Cybersécurité,Grande Entreprise,Rabat,https://techma-labs.ma,Conseil
+CloudMa Digital,BigData,Grande Entreprise,Fès,https://cloudma-digital.ma,Autre
+WebMa Hub,Conseil,Startup,Marrakech,https://webma-hub.ma,Telecom
+CloudFlow Cloud,Banque,PME,Oujda,https://cloudflow-cloud.ma,Autre
+DataHub Solutions,BigData,ETI,Fès,https://datahub-solutions.ma,Autre
+InnoMa Services,Conseil,Startup,Fès,https://innoma-services.ma,SSII
+InnoHub Systems,Finance,Grande Entreprise,Casablanca,https://innohub-systems.ma,Telecom
+DigiMa Labs,Cloud Computing,Grande Entreprise,Oujda,https://digima-labs.ma,Conseil
+SecMa Connect,E-commerce,ETI,Fès,https://secma-connect.ma,Telecom
+DataHub Systems,Technologies,Grande Entreprise,Kénitra,https://datahub-systems.ma,SSII
+TechMa Intelligence,Blockchain,PME,Casablanca,https://techma-intelligence.ma,Telecom
+CloudFlow Connect,Ingénierie,PME,Fès,https://cloudflow-connect.ma,Conseil
+InnoHub Group,Technologies,PME,Tanger,https://innohub-group.ma,Conseil
+CloudHub Flow,BigData,ETI,Agadir,https://cloudhub-flow.ma,Produit
+AIVision Cloud,IoT,Startup,Marrakech,https://aivision-cloud.ma,SSII
+CloudFlow Flow,Digital,Startup,Kénitra,https://cloudflow-flow.ma,SSII
+SecMa Digital,Télécommunications,PME,Agadir,https://secma-digital.ma,Telecom
+CloudFlow Labs,Assurance,Startup,Tanger,https://cloudflow-labs.ma,Banque
+WebMa Digital,Conseil,PME,Rabat,https://webma-digital.ma,Produit
+CloudMa Flow,IA / Machine Learning,PME,Meknès,https://cloudma-flow.ma,Banque
+DigitalFlow Services,IoT,Startup,Meknès,https://digitalflow-services.ma,Banque
+TechMa Systems,Informatique,Startup,Agadir,https://techma-systems.ma,Produit
+SoftMa Hub,Blockchain,PME,Casablanca,https://softma-hub.ma,Autre
+CloudHub Studio,Banque,PME,Casablanca,https://cloudhub-studio.ma,Produit
+DevMa Connect,Technologies,Startup,Casablanca,https://devma-connect.ma,Autre
+InnoHub Labs,IA / Machine Learning,Startup,Agadir,https://innohub-labs.ma,Conseil
+WebMa Intelligence,Ingénierie,PME,Casablanca,https://webma-intelligence.ma,Conseil
+InnoMa Connect,IA / Machine Learning,ETI,Casablanca,https://innoma-connect.ma,SSII
+DevMa Labs,BigData,Grande Entreprise,Kénitra,https://devma-labs.ma,Autre
+NetMa Labs,Digital,ETI,Rabat,https://netma-labs.ma,Autre
+ITPro Labs,BigData,Grande Entreprise,Agadir,https://itpro-labs.ma,Telecom
+DataHub Services,Conseil,Startup,Marrakech,https://datahub-services.ma,Banque
+NetMa Flow,Assurance,Grande Entreprise,Tanger,https://netma-flow.ma,Autre
+AIVision Labs,IA / Machine Learning,ETI,Fès,https://aivision-labs.ma,Banque
+AIVision Studio,Cybersécurité,Grande Entreprise,Oujda,https://aivision-studio.ma,Autre
+NetMa Hub,IoT,ETI,Tanger,https://netma-hub.ma,Conseil
+ITPro Cloud,Cloud Computing,PME,Meknès,https://itpro-cloud.ma,Banque
+InnoHub Digital,Conseil,Grande Entreprise,Rabat,https://innohub-digital.ma,Produit
+TechFlow Cloud,Assurance,Grande Entreprise,Oujda,https://techflow-cloud.ma,Autre
+DigitalFlow Intelligence,IoT,ETI,Marrakech,https://digitalflow-intelligence.ma,Autre
+DataMa Connect,Conseil,Startup,Tanger,https://datama-connect.ma,Conseil
+InnoMa Solutions,Banque,PME,Agadir,https://innoma-solutions.ma,Autre
+ITPro Solutions,IoT,Startup,Marrakech,https://itpro-solutions.ma,Conseil
+DataMa Digital,Informatique,Grande Entreprise,Rabat,https://datama-digital.ma,Conseil
+InnoHub Connect,IoT,PME,Meknès,https://innohub-connect.ma,Produit
+ITPro Digital,Finance,ETI,Kénitra,https://itpro-digital.ma,Autre
+AIVision Services,Télécommunications,PME,Meknès,https://aivision-services.ma,Conseil
+WebMa Connect,Blockchain,Grande Entreprise,Oujda,https://webma-connect.ma,Conseil
+AIVision Systems,Ingénierie,ETI,Meknès,https://aivision-systems.ma,Autre
+CloudFlow Group,Assurance,Startup,Tanger,https://cloudflow-group.ma,Conseil
+SoftMa Systems,Télécommunications,PME,Oujda,https://softma-systems.ma,Produit
+DigiMa Solutions,Cybersécurité,PME,Fès,https://digima-solutions.ma,Telecom
+ITPro Services,IA / Machine Learning,Startup,Agadir,https://itpro-services.ma,Produit
+CloudHub Labs,Banque,Startup,Fès,https://cloudhub-labs.ma,Banque
+ITPro Group,Cloud Computing,ETI,Meknès,https://itpro-group.ma,Conseil
+NetMa Studio,IoT,Startup,Kénitra,https://netma-studio.ma,Banque
+DigitalFlow Group,Cloud Computing,Grande Entreprise,Rabat,https://digitalflow-group.ma,Autre
+CloudMa Labs,IA / Machine Learning,Startup,Tanger,https://cloudma-labs.ma,SSII
+DigiMa Intelligence,Conseil,Grande Entreprise,Tanger,https://digima-intelligence.ma,Banque
+InnoHub Flow,Finance,ETI,Meknès,https://innohub-flow.ma,Autre
+CloudHub Group,BigData,ETI,Casablanca,https://cloudhub-group.ma,Banque
+DevMa Solutions,Cybersécurité,ETI,Oujda,https://devma-solutions.ma,Banque
+NetMa Connect,IoT,Grande Entreprise,Casablanca,https://netma-connect.ma,Telecom
+DigiMa Studio,Informatique,PME,Oujda,https://digima-studio.ma,Produit
+TechFlow Intelligence,BigData,PME,Kénitra,https://techflow-intelligence.ma,Banque
+TechMa Flow,Blockchain,PME,Oujda,https://techma-flow.ma,Autre
+CloudMa Hub,Télécommunications,Startup,Rabat,https://cloudma-hub.ma,Telecom
+CloudMa Tech,Informatique,ETI,Marrakech,https://cloudma-tech.ma,Telecom
+SecMa Cloud,Cybersécurité,Startup,Rabat,https://secma-cloud.ma,Telecom
+DevMa Intelligence,Télécommunications,PME,Tanger,https://devma-intelligence.ma,SSII
+SecMa Hub,Télécommunications,ETI,Rabat,https://secma-hub.ma,Banque
+CloudMa Cloud,Digital,Grande Entreprise,Tanger,https://cloudma-cloud.ma,SSII
+DigitalFlow Tech,Assurance,Grande Entreprise,Fès,https://digitalflow-tech.ma,Produit
+DigitalFlow Hub,Cloud Computing,ETI,Oujda,https://digitalflow-hub.ma,SSII
+DataMa Group,BigData,Startup,Oujda,https://datama-group.ma,Autre
+SecMa Studio,Cloud Computing,Startup,Casablanca,https://secma-studio.ma,Conseil
+DigitalFlow Studio,Banque,ETI,Fès,https://digitalflow-studio.ma,Autre
+TechFlow Solutions,IoT,Startup,Marrakech,https://techflow-solutions.ma,SSII
+DataMa Flow,Cybersécurité,Grande Entreprise,Casablanca,https://datama-flow.ma,Conseil
+TechFlow Connect,IA / Machine Learning,Startup,Casablanca,https://techflow-connect.ma,SSII
+DataHub Tech,Cybersécurité,Grande Entreprise,Rabat,https://datahub-tech.ma,Produit
+TechMa Digital,Finance,PME,Agadir,https://techma-digital.ma,Banque
+SoftMa Group,Cloud Computing,ETI,Marrakech,https://softma-group.ma,Autre
+SoftMa Studio,Technologies,Grande Entreprise,Fès,https://softma-studio.ma,Telecom
+DataHub Group,Cloud Computing,PME,Agadir,https://datahub-group.ma,SSII
+InnoHub Services,E-commerce,PME,Agadir,https://innohub-services.ma,Produit
+AIVision Hub,Conseil,Startup,Oujda,https://aivision-hub.ma,Conseil
+SecMa Services,Blockchain,PME,Rabat,https://secma-services.ma,Autre
+NetMa Solutions,Banque,Startup,Casablanca,https://netma-solutions.ma,Banque
+SecMa Labs,BigData,Startup,Casablanca,https://secma-labs.ma,Autre
+DataHub Connect,Technologies,PME,Casablanca,https://datahub-connect.ma,Autre
+TechMa Services,Blockchain,Grande Entreprise,Agadir,https://techma-services.ma,SSII
+SoftMa Solutions,Cybersécurité,ETI,Meknès,https://softma-solutions.ma,Conseil
+CloudHub Solutions,E-commerce,ETI,Tanger,https://cloudhub-solutions.ma,Produit
+DigiMa Digital,Digital,Startup,Oujda,https://digima-digital.ma,Autre
+DataHub Intelligence,Télécommunications,Startup,Marrakech,https://datahub-intelligence.ma,Telecom
+CloudHub Tech,Banque,Grande Entreprise,Oujda,https://cloudhub-tech.ma,Telecom
+TechFlow Hub,Blockchain,PME,Rabat,https://techflow-hub.ma,Produit
+DataHub Studio,Cybersécurité,PME,Oujda,https://datahub-studio.ma,Autre
+CloudFlow Tech,IoT,Grande Entreprise,Rabat,https://cloudflow-tech.ma,Telecom
+DataMa Services,Télécommunications,ETI,Rabat,https://datama-services.ma,Conseil
+DataMa Studio,Blockchain,ETI,Meknès,https://datama-studio.ma,Autre
+SecMa Systems,Télécommunications,Startup,Tanger,https://secma-systems.ma,Telecom
+CloudHub Digital,BigData,PME,Tanger,https://cloudhub-digital.ma,Autre
+DigitalFlow Systems,Télécommunications,Grande Entreprise,Fès,https://digitalflow-systems.ma,Produit
+DataMa Hub,Banque,PME,Oujda,https://datama-hub.ma,Banque
+DigitalFlow Solutions,IA / Machine Learning,PME,Marrakech,https://digitalflow-solutions.ma,SSII
+TechMa Tech,E-commerce,ETI,Rabat,https://techma-tech.ma,Produit
+InnoHub Cloud,IA / Machine Learning,ETI,Marrakech,https://innohub-cloud.ma,Conseil
+CloudMa Group,IoT,PME,Kénitra,https://cloudma-group.ma,Produit
+AIVision Digital,IoT,ETI,Rabat,https://aivision-digital.ma,SSII
+DataMa Intelligence,Digital,ETI,Meknès,https://datama-intelligence.ma,Telecom
+DigitalFlow Flow,Conseil,ETI,Rabat,https://digitalflow-flow.ma,Conseil
+DevMa Tech,BigData,Startup,Marrakech,https://devma-tech.ma,SSII
+TechFlow Labs,BigData,Grande Entreprise,Kénitra,https://techflow-labs.ma,Produit
+InnoMa Tech,Télécommunications,PME,Kénitra,https://innoma-tech.ma,Autre
+TechMa Solutions,IoT,Startup,Fès,https://techma-solutions.ma,Telecom
+DataHub Digital,Informatique,Grande Entreprise,Rabat,https://datahub-digital.ma,Produit
+CloudMa Studio,Cybersécurité,ETI,Rabat,https://cloudma-studio.ma,Telecom
+AIVision Solutions,IoT,PME,Marrakech,https://aivision-solutions.ma,Telecom
+InnoMa Cloud,Informatique,ETI,Rabat,https://innoma-cloud.ma,Conseil
+DigiMa Systems,Cybersécurité,PME,Tanger,https://digima-systems.ma,SSII
+InnoHub Intelligence,Informatique,PME,Oujda,https://innohub-intelligence.ma,Autre
+NetMa Intelligence,Technologies,Grande Entreprise,Marrakech,https://netma-intelligence.ma,Banque
+WebMa Cloud,E-commerce,Grande Entreprise,Agadir,https://webma-cloud.ma,Conseil
+AIVision Tech,Technologies,ETI,Marrakech,https://aivision-tech.ma,Conseil
+DevMa Flow,Blockchain,Grande Entreprise,Meknès,https://devma-flow.ma,Conseil
+DataMa Tech,Informatique,Grande Entreprise,Rabat,https://datama-tech.ma,Telecom
+TechMa Connect,BigData,Grande Entreprise,Meknès,https://techma-connect.ma,Produit
+DevMa Services,Finance,PME,Rabat,https://devma-services.ma,Telecom
+CloudHub Hub,Informatique,PME,Marrakech,https://cloudhub-hub.ma,Conseil
+DigitalFlow Digital,Finance,PME,Marrakech,https://digitalflow-digital.ma,Telecom
+DevMa Studio,Ingénierie,Grande Entreprise,Marrakech,https://devma-studio.ma,Produit
+CloudHub Systems,Informatique,Startup,Agadir,https://cloudhub-systems.ma,Banque
+ITPro Intelligence,Assurance,ETI,Meknès,https://itpro-intelligence.ma,SSII
+InnoHub Solutions,Cybersécurité,ETI,Oujda,https://innohub-solutions.ma,Produit
+TechFlow Flow,Cloud Computing,Grande Entreprise,Meknès,https://techflow-flow.ma,Produit
+CloudMa Intelligence,Conseil,PME,Fès,https://cloudma-intelligence.ma,SSII
+CloudMa Solutions,Conseil,PME,Rabat,https://cloudma-solutions.ma,Banque
+SecMa Tech,Blockchain,PME,Fès,https://secma-tech.ma,Telecom
+DataHub Hub,BigData,ETI,Oujda,https://datahub-hub.ma,Autre
+CloudHub Connect,Cloud Computing,PME,Agadir,https://cloudhub-connect.ma,Autre
+SoftMa Intelligence,Assurance,Startup,Casablanca,https://softma-intelligence.ma,Telecom
+SecMa Solutions,Cybersécurité,Grande Entreprise,Rabat,https://secma-solutions.ma,SSII
+WebMa Group,Assurance,Startup,Rabat,https://webma-group.ma,Banque
+TechMa Hub,Banque,PME,Fès,https://techma-hub.ma,Banque
+InnoMa Group,Informatique,ETI,Oujda,https://innoma-group.ma,Autre
+CloudMa Services,Ingénierie,Startup,Kénitra,https://cloudma-services.ma,Conseil
+NetMa Tech,Cloud Computing,PME,Meknès,https://netma-tech.ma,Autre
+AIVision Group,Blockchain,Startup,Kénitra,https://aivision-group.ma,Banque
+InnoMa Intelligence,Blockchain,Startup,Agadir,https://innoma-intelligence.ma,Banque
+DevMa Digital,IA / Machine Learning,Grande Entreprise,Casablanca,https://devma-digital.ma,Autre
+CloudHub Services,IA / Machine Learning,Startup,Agadir,https://cloudhub-services.ma,Banque
+WebMa Systems,Informatique,ETI,Tanger,https://webma-systems.ma,SSII
+SoftMa Cloud,E-commerce,ETI,Meknès,https://softma-cloud.ma,Conseil
+CloudHub Intelligence,IoT,Startup,Agadir,https://cloudhub-intelligence.ma,Banque
+ITPro Studio,Assurance,ETI,Meknès,https://itpro-studio.ma,Conseil
+TechMa Group,Technologies,Grande Entreprise,Marrakech,https://techma-group.ma,Autre
+SoftMa Services,Conseil,Startup,Meknès,https://softma-services.ma,SSII
+TechFlow Studio,Ingénierie,ETI,Rabat,https://techflow-studio.ma,Banque
